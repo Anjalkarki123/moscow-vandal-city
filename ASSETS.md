@@ -16,7 +16,8 @@ Everything here is free. Nothing was purchased and no paid service is used. "Acc
 
 | Item | Source | Licence |
 |---|---|---|
-| AJ: base mesh, rig, mouth shapes and clothes | [MakeHuman](https://static.makehumancommunity.org/) base mesh and CC0 asset packs, reshaped, repainted and given new hair here from AJ's own photos | CC0 |
+| AJ: base mesh, rig, mouth shapes and clothes | [MakeHuman](https://static.makehumancommunity.org/) base mesh and CC0 asset packs, used for the body, clothes and hands | CC0 |
+| AJ: head, face, hair and expressions | [Microsoft Rocketbox avatar library](https://github.com/microsoft/Microsoft-Rocketbox), avatar Male_Adult_08, fitted to the body here (`tools/character/newhead.py`) | MIT |
 | Eight townspeople | [Microsoft Rocketbox avatar library](https://github.com/microsoft/Microsoft-Rocketbox), converted and reduced here. Generic avatars, not real people of Moscow | MIT |
 | Skin micro-detail | [Lee Perry-Smith head scan](https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/LeePerrySmith), Infinite-Realities | CC BY 3.0 |
 | Punch, block, roll, hit, knockdown, drive, sit, talk and similar clips | [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html), retargeted; guard, block, kick and get-up edited here | CC0 |
